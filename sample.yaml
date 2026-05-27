@@ -1,8 +1,13 @@
+# Copyright (c) 2026 henry1758f
+# SPDX-License-Identifier: Apache-2.0
+
 sample:
-  name: I2C custom target sample
+  name: nRF54L15DK MCP23017 I2C register read sample
 tests:
-  sample.drivers.i2c.custom_target:
-    tags: i2c_target
+  sample.drivers.i2c.mcp23017_read:
+    tags:
+      - i2c
+      - mcp23017
     platform_allow:
-      - lpcxpresso55s69/lpc55s69/cpu0
+      - nrf54l15dk/nrf54l15/cpuapp
     harness: TBD
